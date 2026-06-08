@@ -12,3 +12,8 @@ def multiplication(a,b):
     return a*b
 Product = multiplication(5,6)
 print("Multiplication is : ",Product)
+
+def division(a,b):
+    return a/b
+Quotient = division(10,5)
+print("Division is : ",Quotient)

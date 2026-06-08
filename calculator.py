@@ -7,3 +7,8 @@ def subtraction(a,b):
     return a-b
 Difference =subtraction(10,6)
 print("Subtraction is :",Difference)
+
+def multiplication(a,b):
+    return a*b
+Product = multiplication(5,6)
+print("Multiplication is : ",Product)

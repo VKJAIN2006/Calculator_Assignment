@@ -17,3 +17,13 @@ def division(a,b):
     return a/b
 Quotient = division(10,5)
 print("Division is : ",Quotient)
+
+def modulus(a,b):
+    return a%b
+Remainder = modulus(10,3)
+print("Modulus is : ",Remainder)
+
+def floordivision(a,b):
+    return a//b
+FloorQuotient = floordivision(10,3)
+print("Floor Division is : ",FloorQuotient)
